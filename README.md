@@ -10,7 +10,7 @@ I like getting close enough to a problem to understand what makes it hard, then 
 
 **If an AI suggests a root cause, can the engineer on call trace it back to the logs?**
 
-KaiOps is my open-source incident investigation assistant. It builds a timeline from service logs and links hypotheses to observations. Each observation cites specific log entries. The API rejects an investigation if a quoted excerpt is missing from the source it cites.
+KAIPSO is my open-source incident investigation assistant. It builds a timeline from service logs and links hypotheses to observations. Each observation cites specific log entries. The API rejects an investigation if a quoted excerpt is missing from the source it cites.
 
 That check proves the quote is real. Whether it supports the conclusion is a separate question, and one I want engineers to be able to answer quickly.
 
