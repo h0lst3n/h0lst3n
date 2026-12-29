@@ -6,7 +6,7 @@ I’ve spent 13+ years building web products and the tools teams use to ship the
 
 I like getting close enough to a problem to understand what makes it hard, then building something the team can run without me.
 
-## 🧠 Currently building [KaiOps](https://github.com/h0lst3n/KaiOps)
+## 🧠 Currently building [KAIPSO](https://github.com/h0lst3n/KAIPSO)
 
 **If an AI suggests a root cause, can the engineer on call trace it back to the logs?**
 
@@ -14,7 +14,7 @@ KaiOps is my open-source incident investigation assistant. It builds a timeline 
 
 That check proves the quote is real. Whether it supports the conclusion is a separate question, and one I want engineers to be able to answer quickly.
 
-[Explore the code and architecture →](https://github.com/h0lst3n/KaiOps#architecture)
+[Explore the code and architecture →](https://github.com/h0lst3n/KAIPSO#architecture)
 
 ## 🛠️ Selected engineering work
 
